@@ -14,4 +14,9 @@ https://github.com/kimsin3003/X10/wiki/0-CCTips
 8. Ray  
 9. AABB    
 10. OBB  
-11. Cubemap 
+11. Cubemap   
+  
+
+##참고 링크   
+1. http://www.cocos2d-x.org/wiki/3D_Graphics#Coordinate-transformation   
+2. http://cocos2d-x.org/docs/programmers-guide/3d/    
